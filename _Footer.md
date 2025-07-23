@@ -1,0 +1,1 @@
+If you want to contribute or need support join the [Wuchang: Fallen Feathers Modding Discord](https://discord.gg/g3hTz4vX2h)
