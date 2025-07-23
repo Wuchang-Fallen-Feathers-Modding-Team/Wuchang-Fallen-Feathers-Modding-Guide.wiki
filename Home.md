@@ -4,18 +4,18 @@
 
 Welcome to the Wuchang-Fallen-Feathers-Modding-Team/Wuchang-Fallen-Feathers-Modding-Guide wiki!
 
-This is Stellar Blade Modding Wiki Team. 
+This is Wuchang: Fallen Feathers Modding Wiki Team. 
 
-We are continually working on building wiki page which would include most modding related information and guide you would need to have for modding Stellar Blade.  Our goal is to make sure everyone will be able to find what they looking for with modding this game. We are welcoming every experienced UE modders to contribute their knowledge on wiki and be credited. 
+We are continually working on building wiki page which would include most modding related information and guide you would need to have for modding Wuchang: Fallen Feathers.  Our goal is to make sure everyone will be able to find what they looking for with modding this game. We are welcoming every experienced UE modders to contribute their knowledge on wiki and be credited. 
 
 If you have passion and would like to support this project with us, you can contact us in our official modding server.
 
 This guide will be continually updating after game releases. 
 
--_Stellar Blade Modding Team_
+-_Wuchang: Fallen Feathers Modding Team_
 
 # •✦•Credits•✦•
-🥇Gratefully thanks to our hardworking and helpful Stellar Blade Modding Wiki Team members :🥇 
+🥇Gratefully thanks to our hardworking and helpful Wuchang: Fallen Feathers Modding Wiki Team members :🥇 
 
 • -_[Misberave](https://github.com/Misberave)_
 
@@ -39,7 +39,7 @@ One experienced UE Modder who provided the script fix and fbx exporter for the k
 
 • -_[Njaecha](https://github.com/Njaecha)_
 
-One experienced script maker who made fixes for fbx exporter for Stellar Blade.
+One experienced script maker who made fixes for fbx exporter for Wuchang: Fallen Feathers.
 
 • -_**[HaiseSaeye](https://github.com/HaiseSaeye)**_
 
@@ -61,7 +61,7 @@ One experienced UE Modder who mainly scripted document on Audio section.
 
 One experienced UE Modder who provided sources document on Material section and useful tips for other documents.
 
-• -_[Kiyopon](https://github.com/orgs/Stellar-Blade-Modding-Team/people/Kiyopon46)_
+• -_[Kiyopon](https://github.com/orgs/Wuchang-Fallen-Feathers-Modding-Team/people/Kiyopon46)_
 
 One passionate UE Modder who provided useful feedbacks of bugs and errors.
 
@@ -85,7 +85,7 @@ One passionate UE Modder who provide support for scripting in Audio and Material
 
 One experienced UE Modder who provided useful knowledges on Textures section.
 
-• -_[Heuwu 말차빙수](https://github.com/StellarBladeModding)_
+• -_[Heuwu 말차빙수](https://github.com/Wuchang-Fallen-Feathers-Modding-Team)_
 
 One casual UE Modder and 3D Artist who scripted overall documents on most sections and designer of headlines.
 
