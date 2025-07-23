@@ -2,7 +2,7 @@
 
 <img width="1445" height="813" alt="kudXoGpFsr" src="https://github.com/user-attachments/assets/fab5f539-b0d7-4968-acd9-2f6821788a3f" />
 
-Welcome to the Wuchang-Fallen-Feathers-Modding-Team/Wuchang-Fallen-Feathers-Modding-Guide wiki!
+Welcome to the Wuchang: Fallen Feathers Modding Team/Wuchang: Fallen Feathers Modding Guide wiki!
 
 This is Wuchang: Fallen Feathers Modding Wiki Team. 
 
