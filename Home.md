@@ -1,6 +1,6 @@
 # •✦•Introduction•✦•
 
-<img width="3840" height="2160" alt="kudXoGpFsr" src="https://github.com/user-attachments/assets/fab5f539-b0d7-4968-acd9-2f6821788a3f" />
+<img width="1920" height="1080" alt="kudXoGpFsr" src="https://github.com/user-attachments/assets/fab5f539-b0d7-4968-acd9-2f6821788a3f" />
 
 Welcome to the Wuchang-Fallen-Feathers-Modding-Team/Wuchang-Fallen-Feathers-Modding-Guide wiki!
 
