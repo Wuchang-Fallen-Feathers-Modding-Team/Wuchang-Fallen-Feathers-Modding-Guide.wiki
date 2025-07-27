@@ -2,28 +2,28 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>Wuchang: Fallen Feathers - Mod Installation Guide</h1>
 <h2>Overview</h2>
-This guide covers the complete process of installing packaged mod files for Wuchang: Fallen Feathers. Installation methods differ significantly between game platforms, so follow the section that matches your game version.
+<p>This guide covers the complete process of installing packaged mod files for Wuchang: Fallen Feathers. <strong>Installation methods differ significantly</strong> between game platforms, so follow the section that matches your game version.</p>
 <blockquote>
-[!IMPORTANT]
-Before proceeding, ensure you have completed the <a href="https://github.com/Wuchang-Fallen-Feathers-Modding-Team/Wuchang-Fallen-Feathers-Modding-Guide/wiki/Packaging-Mods">Mod Packaging</a> process. This guide assumes you have successfully created your mod package files.
+<p>[!IMPORTANT]
+Before proceeding, ensure you have completed the <a href="https://github.com/Wuchang-Fallen-Feathers-Modding-Team/Wuchang-Fallen-Feathers-Modding-Guide/wiki/Packaging-Mods">Mod Packaging</a> process. This guide assumes you have successfully created your mod package files.</p>
 </blockquote>
 <hr>
 <h2>Prerequisites: Wuchang Mod Enabler</h2>
 <blockquote>
-[!WARNING]
-Essential Requirement: Mod Enabler Installation
-Before installing any mods, you MUST install the <a href="https://ayakamods.cc/mods/wuchang-mod-enabler.819/">Wuchang Mod Enabler</a> first. Without this mod enabler, your mods will not load in the game.
+<p>[!WARNING]
+<strong>Essential Requirement: Mod Enabler Installation</strong></p>
+<p>Before installing any mods, you <strong>MUST</strong> install the <a href="https://ayakamods.cc/mods/wuchang-mod-enabler.819/">Wuchang Mod Enabler</a> first. Without this mod enabler, your mods will not load in the game.</p>
 </blockquote>
 <h3>Installing Wuchang Mod Enabler</h3>
 <ol>
-Download the <a href="https://ayakamods.cc/mods/wuchang-mod-enabler.819/">Wuchang Mod Enabler</a> from AyakaMods
-Follow the installation instructions provided with the mod enabler
-Verify the enabler is working by launching the game once
-Only proceed with mod installation after confirming the enabler functions correctly
+<li>Download the <a href="https://ayakamods.cc/mods/wuchang-mod-enabler.819/">Wuchang Mod Enabler</a> from AyakaMods</li>
+<li>Follow the installation instructions provided with the mod enabler</li>
+<li>Verify the enabler is working by launching the game once</li>
+<li>Only proceed with mod installation after confirming the enabler functions correctly</li>
 </ol>
 <blockquote>
-[!NOTE]
-The Wuchang Mod Enabler acts as a bridge that allows the game to recognize and load custom mod files. All mod installations depend on this foundational tool.
+<p>[!NOTE]
+The Wuchang Mod Enabler acts as a bridge that allows the game to recognize and load custom mod files. All mod installations depend on this foundational tool.</p>
 </blockquote>
 <hr>
 <h2>Platform Differences Overview</h2>
@@ -36,212 +36,212 @@ Steam/Epic | [AnyName]_P.pak | ~mods or LogicMods subfolder | Flexible naming wi
 
 <hr>
 <h2>Step 1: Locating Your Packaged Mod Files</h2>
-After completing the packaging process, navigate to your designated output folder to find your mod files.
+<p>After completing the packaging process, navigate to your designated output folder to find your mod files.</p>
 <h3>File Location Structure</h3>
-Your packaged mod files will be located at:
+<p>Your packaged mod files will be located at:</p>
 <pre><code>[OutputFolder]\WindowsNoEditor\[ProjectName]\Content\Paks\
 </code></pre>
-<img src="https://github.com/user-attachments/assets/f093a6ef-d5dd-4c9e-8c29-1987e4e7c15e" alt="Mod Package Location">
+<p><img src="https://github.com/user-attachments/assets/f093a6ef-d5dd-4c9e-8c29-1987e4e7c15e" alt="Mod Package Location"></p>
 <h3>Expected Files</h3>
-You should find 1 file in this directory:
+<p>You should find <strong>1 file</strong> in this directory:</p>
 <ul>
-<code>pakchunk[YourChunkID]-WindowsNoEditor.pak</code>
+<li><code>pakchunk[YourChunkID]-WindowsNoEditor.pak</code></li>
 </ul>
 <blockquote>
-[!NOTE]
-These pakchunk files represent your completed mod files created during the Unreal Engine packaging process.
+<p>[!NOTE]
+These pakchunk files represent your completed mod files created during the Unreal Engine packaging process.</p>
 </blockquote>
 <hr>
 <h2>Step 2: Platform-Specific Installation</h2>
-Choose the installation method that matches your game platform:
+<p>Choose the installation method that matches your game platform:</p>
 <h3>🎮 Xbox Game Pass PC (Microsoft Store)</h3>
 <h4>Naming Requirements</h4>
-For Xbox Game Pass PC, you must use the specific naming convention:
-Required filename: <code>Project_Plague-WinGDK_4_P.pak</code>
+<p>For Xbox Game Pass PC, you <strong>must</strong> use the specific naming convention:</p>
+<p><strong>Required filename</strong>: <code>Project_Plague-WinGDK_4_P.pak</code></p>
 <h4>Renaming Process</h4>
 <ol>
-Locate your pakchunk file: <code>pakchunk[YourChunkID]-WindowsNoEditor.pak</code>
-Rename it to: <code>Project_Plague-WinGDK_4_P.pak</code>
+<li>Locate your pakchunk file: <code>pakchunk[YourChunkID]-WindowsNoEditor.pak</code></li>
+<li>Rename it to: <code>Project_Plague-WinGDK_4_P.pak</code></li>
 </ol>
 <h4>Installation Location</h4>
 <ul>
-Navigate to your Xbox Game Pass game directory
-Place the renamed file directly in the main <code>Paks</code> folder
-Path example: <code>C:\XboxGames\WuchangFallenFeathers\Content\Paks\</code>
+<li>Navigate to your Xbox Game Pass game directory</li>
+<li>Place the renamed file directly in the main <code>Paks</code> folder</li>
+<li>Path example: <code>C:\XboxGames\WuchangFallenFeathers\Content\Paks\</code></li>
 </ul>
 <blockquote>
-[!WARNING]
-Xbox Game Pass Specific Requirements
+<p>[!WARNING]
+<strong>Xbox Game Pass Specific Requirements</strong></p>
 <ul>
-The exact filename <code>Project_Plague-WinGDK_4_P.pak</code> is mandatory for Xbox Game Pass
-Do not create subfolders - place files directly in the main Paks directory
-Failure to use the correct naming will prevent the mod from loading
-Ensure Wuchang Mod Enabler is properly installed and functioning
+<li>The exact filename <code>Project_Plague-WinGDK_4_P.pak</code> is <strong>mandatory</strong> for Xbox Game Pass</li>
+<li>Do not create subfolders - place files directly in the main Paks directory</li>
+<li>Failure to use the correct naming will prevent the mod from loading</li>
+<li>Ensure Wuchang Mod Enabler is properly installed and functioning</li>
 </ul>
 </blockquote>
 <hr>
 <h3>💨 Steam/Epic Games Store</h3>
 <h4>Naming Requirements</h4>
-For Steam/Epic versions, you have flexible naming with one requirement:
-Required format: <code>[YourModName]_P.pak</code>
+<p>For Steam/Epic versions, you have <strong>flexible naming</strong> with one requirement:</p>
+<p><strong>Required format</strong>: <code>[YourModName]_P.pak</code></p>
 <h4>Renaming Examples</h4>
 <ul>
-<code>MyAwesomeMod_P.pak</code>
-<code>CharacterSkin_P.pak</code>
-<code>TestMod_P.pak</code>
+<li><code>MyAwesomeMod_P.pak</code></li>
+<li><code>CharacterSkin_P.pak</code></li>
+<li><code>TestMod_P.pak</code></li>
 </ul>
 <h4>Installation Location Options</h4>
-You have two installation folder options:
-Option 1: ~mods folder (Recommended)
+<p>You have <strong>two installation folder options</strong>:</p>
+<p><strong>Option 1: ~mods folder (Recommended)</strong></p>
 <ol>
-Navigate to: <code>[GameDirectory]\SB\Content\Paks\</code>
-Create a new folder named <code>~mods</code>
-Place your mod files inside this folder
+<li>Navigate to: <code>[GameDirectory]\SB\Content\Paks\</code></li>
+<li>Create a new folder named <code>~mods</code></li>
+<li>Place your mod files inside this folder</li>
 </ol>
-Option 2: LogicMods folder
+<p><strong>Option 2: LogicMods folder</strong></p>
 <ol>
-Navigate to: <code>[GameDirectory]\SB\Content\Paks\</code>
-Create a new folder named <code>LogicMods</code>
-Place your mod files inside this folder
+<li>Navigate to: <code>[GameDirectory]\SB\Content\Paks\</code></li>
+<li>Create a new folder named <code>LogicMods</code></li>
+<li>Place your mod files inside this folder</li>
 </ol>
 <h4>Installation Process</h4>
 <ol>
-Rename your pakchunk file: <code>pakchunk[YourChunkID]-WindowsNoEditor.pak</code> → <code>[YourModName]_P.pak</code>
-Copy this one file (<code>.pak</code>) to your chosen subfolder
-Path examples:
+<li>Rename your pakchunk file: <code>pakchunk[YourChunkID]-WindowsNoEditor.pak</code> → <code>[YourModName]_P.pak</code></li>
+<li>Copy this one file (<code>.pak</code>) to your chosen subfolder</li>
+<li>Path examples:
 <ul>
-<code>D:\Steam\steamapps\common\WuchangFallenFeathers\SB\Content\Paks\~mods\</code>
-<code>D:\Epic Games\WuchangFallenFeathers\SB\Content\Paks\~mods\</code>
-<code>D:\Steam\steamapps\common\WuchangFallenFeathers\SB\Content\Paks\LogicMods\</code>
+<li><code>D:\Steam\steamapps\common\WuchangFallenFeathers\SB\Content\Paks\~mods\</code></li>
+<li><code>D:\Epic Games\WuchangFallenFeathers\SB\Content\Paks\~mods\</code></li>
+<li><code>D:\Steam\steamapps\common\WuchangFallenFeathers\SB\Content\Paks\LogicMods\</code></li>
 </ul>
-
+</li>
 </ol>
-<img src="https://github.com/user-attachments/assets/cf391b87-8679-4418-aa4a-41ffb780d205" alt="Steam/Epic Installation Structure">
+<p><img src="https://github.com/user-attachments/assets/cf391b87-8679-4418-aa4a-41ffb780d205" alt="Steam/Epic Installation Structure"></p>
 <blockquote>
-[!TIP]
-Steam/Epic Advantages
+<p>[!TIP]
+<strong>Steam/Epic Advantages</strong></p>
 <ul>
-Flexible mod naming allows for better organization
-Subfolder structure keeps mods separate from game files
-Easier to manage multiple mods simultaneously
-Works with both Steam and Epic Games Store versions
+<li>Flexible mod naming allows for better organization</li>
+<li>Subfolder structure keeps mods separate from game files</li>
+<li>Easier to manage multiple mods simultaneously</li>
+<li>Works with both Steam and Epic Games Store versions</li>
 </ul>
 </blockquote>
 <hr>
 <h2>Step 3: Verification and Testing</h2>
 <h3>Pre-Launch Checklist</h3>
 <ul>
-✅ Wuchang Mod Enabler installed and functional
-✅ Correct file naming for your platform
-✅ Files placed in proper directory
-✅ One .pak file copied correctly
-✅ No file conflicts with other mods
+<li>✅ Wuchang Mod Enabler installed and functional</li>
+<li>✅ Correct file naming for your platform</li>
+<li>✅ Files placed in proper directory</li>
+<li>✅ One .pak file copied correctly</li>
+<li>✅ No file conflicts with other mods</li>
 </ul>
 <h3>Testing Your Installation</h3>
 <ol>
-Launch the game normally
-Check for mod functionality in-game
-Monitor for crashes or conflicts
-Verify assets load correctly
-Confirm mod enabler is detecting your mods
+<li>Launch the game normally</li>
+<li>Check for mod functionality in-game</li>
+<li>Monitor for crashes or conflicts</li>
+<li>Verify assets load correctly</li>
+<li>Confirm mod enabler is detecting your mods</li>
 </ol>
 <hr>
 <h2>Troubleshooting</h2>
 <h3>Common Installation Issues</h3>
 <h4>Mod Not Loading</h4>
 <ul>
-First Check: Verify Wuchang Mod Enabler is properly installed and functioning
-Xbox Game Pass: Verify exact filename <code>Project_Plague-WinGDK_4_P.pak</code>
-Steam/Epic: Ensure filename ends with <code>_P.pak</code>
-All Platforms: Check file placement in the correct directory
+<li><strong>First Check</strong>: Verify Wuchang Mod Enabler is properly installed and functioning</li>
+<li><strong>Xbox Game Pass</strong>: Verify exact filename <code>Project_Plague-WinGDK_4_P.pak</code></li>
+<li><strong>Steam/Epic</strong>: Ensure filename ends with <code>_P.pak</code></li>
+<li><strong>All Platforms</strong>: Check file placement in the correct directory</li>
 </ul>
 <h4>Game Crashes on Startup</h4>
 <ul>
-Check if Wuchang Mod Enabler is compatible with your game version
-Remove recently installed mods one by one to identify conflicts
-Verify all required files (.pak) are present
-Check game version compatibility
+<li>Check if Wuchang Mod Enabler is compatible with your game version</li>
+<li>Remove recently installed mods one by one to identify conflicts</li>
+<li>Verify all required files (.pak) are present</li>
+<li>Check game version compatibility</li>
 </ul>
 <h4>Mod Enabler Issues</h4>
 <ul>
-Download the latest version of Wuchang Mod Enabler
-Check compatibility with your game version
-Verify installation according to enabler documentation
-Test with a known working mod to confirm functionality
+<li>Download the latest version of Wuchang Mod Enabler</li>
+<li>Check compatibility with your game version</li>
+<li>Verify installation according to enabler documentation</li>
+<li>Test with a known working mod to confirm functionality</li>
 </ul>
 <h4>Asset Conflicts</h4>
 <blockquote>
-[!CAUTION]
-Avoiding Mod Conflicts
+<p>[!CAUTION]
+<strong>Avoiding Mod Conflicts</strong></p>
 <ul>
-Never install multiple mods that replace the same game asset
-Test mods individually before combining them
-Keep backup saves before installing new mods
-Document your installed mods for easier troubleshooting
-Ensure mod enabler supports multiple mods simultaneously
+<li>Never install multiple mods that replace the same game asset</li>
+<li>Test mods individually before combining them</li>
+<li>Keep backup saves before installing new mods</li>
+<li>Document your installed mods for easier troubleshooting</li>
+<li>Ensure mod enabler supports multiple mods simultaneously</li>
 </ul>
 </blockquote>
 <h3>Platform-Specific Issues</h3>
 <h4>Xbox Game Pass PC</h4>
 <ul>
-File permissions: Ensure you have write access to the Xbox Games directory
-Windows Store updates: Game updates may remove mod files and affect enabler
-Antivirus interference: Some antivirus software may block mod files or enabler
-Enabler compatibility: Verify enabler works with Xbox Game Pass version
+<li><strong>File permissions</strong>: Ensure you have write access to the Xbox Games directory</li>
+<li><strong>Windows Store updates</strong>: Game updates may remove mod files and affect enabler</li>
+<li><strong>Antivirus interference</strong>: Some antivirus software may block mod files or enabler</li>
+<li><strong>Enabler compatibility</strong>: Verify enabler works with Xbox Game Pass version</li>
 </ul>
 <h4>Steam/Epic Games Store</h4>
 <ul>
-Game integrity: Verify game files if mods stop working after updates
-Folder permissions: Ensure proper read/write permissions for mod folders
-Path length: Avoid extremely long file paths that may cause issues
-Launcher differences: Epic and Steam may have slightly different folder structures
+<li><strong>Game integrity</strong>: Verify game files if mods stop working after updates</li>
+<li><strong>Folder permissions</strong>: Ensure proper read/write permissions for mod folders</li>
+<li><strong>Path length</strong>: Avoid extremely long file paths that may cause issues</li>
+<li><strong>Launcher differences</strong>: Epic and Steam may have slightly different folder structures</li>
 </ul>
 <hr>
 <h2>Best Practices</h2>
 <h3>Organization Tips</h3>
 <ul>
-Keep Wuchang Mod Enabler updated to the latest version
-Use descriptive mod names for easier identification
-Keep mod documentation with installation notes
-Create mod lists for different playthroughs
-Regular backups of working mod configurations
+<li>Keep Wuchang Mod Enabler updated to the latest version</li>
+<li>Use descriptive mod names for easier identification</li>
+<li>Keep mod documentation with installation notes</li>
+<li>Create mod lists for different playthroughs</li>
+<li>Regular backups of working mod configurations</li>
 </ul>
 <h3>Safety Guidelines</h3>
 <ul>
-Always backup save files before installing mods or enabler
-Test mods in isolation before combining them
-Keep original game files intact
-Monitor game performance after mod installation
-Update enabler when game receives major updates
+<li>Always backup save files before installing mods or enabler</li>
+<li>Test mods in isolation before combining them</li>
+<li>Keep original game files intact</li>
+<li>Monitor game performance after mod installation</li>
+<li>Update enabler when game receives major updates</li>
 </ul>
 <hr>
 <h2>Platform Summary</h2>
 <h3>Quick Reference</h3>
-Xbox Game Pass PC Users:
+<p><strong>Xbox Game Pass PC Users:</strong></p>
 <ul>
-Prerequisite: Wuchang Mod Enabler installed
-Filename: <code>Project_Plague-WinGDK_4_P.pak</code>
-Location: Main Paks folder
-No subfolders required
+<li>Prerequisite: Wuchang Mod Enabler installed</li>
+<li>Filename: <code>Project_Plague-WinGDK_4_P.pak</code></li>
+<li>Location: Main Paks folder</li>
+<li>No subfolders required</li>
 </ul>
-Steam/Epic Users:
+<p><strong>Steam/Epic Users:</strong></p>
 <ul>
-Prerequisite: Wuchang Mod Enabler installed
-Filename: <code>[AnyName]_P.pak</code>
-Location: <code>~mods</code> or <code>LogicMods</code> subfolder
-Flexible naming and organization
+<li>Prerequisite: Wuchang Mod Enabler installed</li>
+<li>Filename: <code>[AnyName]_P.pak</code></li>
+<li>Location: <code>~mods</code> or <code>LogicMods</code> subfolder</li>
+<li>Flexible naming and organization</li>
 </ul>
 <blockquote>
-[!NOTE]
-Staying Updated
-Installation methods may change with game updates. Always check:
+<p>[!NOTE]
+<strong>Staying Updated</strong></p>
+<p>Installation methods may change with game updates. Always check:</p>
 <ul>
-<a href="https://ayakamods.cc/mods/wuchang-mod-enabler.819/">Wuchang Mod Enabler</a> for updates
-Modding community for the latest installation procedures
-Game compatibility information before major updates
+<li><a href="https://ayakamods.cc/mods/wuchang-mod-enabler.819/">Wuchang Mod Enabler</a> for updates</li>
+<li>Modding community for the latest installation procedures</li>
+<li>Game compatibility information before major updates</li>
 </ul>
 </blockquote>
-<em>Happy modding!</em> 🎮</body></html><!--EndFragment-->
+<p><em>Happy modding!</em> 🎮</p></body></html><!--EndFragment-->
 </body>
 </html># Wuchang: Fallen Feathers - Mod Installation Guide
 
@@ -263,10 +263,10 @@ This guide covers the complete process of installing packaged mod files for Wuch
 
 ### Installing Wuchang Mod Enabler
 
-1. **Download** the [Wuchang Mod Enabler](https://ayakamods.cc/mods/wuchang-mod-enabler.819/) from AyakaMods
-2. **Follow the installation instructions** provided with the mod enabler
-3. **Verify the enabler is working** by launching the game once
-4. **Only proceed with mod installation** after confirming the enabler functions correctly
+1. Download the [Wuchang Mod Enabler](https://ayakamods.cc/mods/wuchang-mod-enabler.819/) from AyakaMods
+2. Follow the installation instructions provided with the mod enabler
+3. Verify the enabler is working by launching the game once
+4. Only proceed with mod installation after confirming the enabler functions correctly
 
 > [!NOTE]
 > The Wuchang Mod Enabler acts as a bridge that allows the game to recognize and load custom mod files. All mod installations depend on this foundational tool.
@@ -315,13 +315,13 @@ For Xbox Game Pass PC, you **must** use the specific naming convention:
 **Required filename**: `Project_Plague-WinGDK_4_P.pak`
 
 #### Renaming Process
-1. **Locate your pakchunk file**: `pakchunk[YourChunkID]-WindowsNoEditor.pak`
-2. **Rename it to**: `Project_Plague-WinGDK_4_P.pak`
+1. Locate your pakchunk file: `pakchunk[YourChunkID]-WindowsNoEditor.pak`
+2. Rename it to: `Project_Plague-WinGDK_4_P.pak`
 
 #### Installation Location
-- **Navigate to your Xbox Game Pass game directory**
-- **Place the renamed file** directly in the main `Paks` folder
-- **Path example**: `C:\XboxGames\WuchangFallenFeathers\Content\Paks\`
+- Navigate to your Xbox Game Pass game directory
+- Place the renamed file directly in the main `Paks` folder
+- Path example: `C:\XboxGames\WuchangFallenFeathers\Content\Paks\`
 
 > [!WARNING]
 > **Xbox Game Pass Specific Requirements**
@@ -349,19 +349,19 @@ For Steam/Epic versions, you have **flexible naming** with one requirement:
 You have **two installation folder options**:
 
 **Option 1: ~mods folder (Recommended)**
-1. **Navigate to**: `[GameDirectory]\SB\Content\Paks\`
-2. **Create a new folder** named `~mods`
-3. **Place your mod files** inside this folder
+1. Navigate to: `[GameDirectory]\SB\Content\Paks\`
+2. Create a new folder named `~mods`
+3. Place your mod files inside this folder
 
 **Option 2: LogicMods folder**
-1. **Navigate to**: `[GameDirectory]\SB\Content\Paks\`
-2. **Create a new folder** named `LogicMods`
-3. **Place your mod files** inside this folder
+1. Navigate to: `[GameDirectory]\SB\Content\Paks\`
+2. Create a new folder named `LogicMods`
+3. Place your mod files inside this folder
 
 #### Installation Process
-1. **Rename your pakchunk file**: `pakchunk[YourChunkID]-WindowsNoEditor.pak` → `[YourModName]_P.pak`
-2. **Copy this one file** (`.pak`) to your chosen subfolder
-3. **Path examples**:
+1. Rename your pakchunk file: `pakchunk[YourChunkID]-WindowsNoEditor.pak` → `[YourModName]_P.pak`
+2. Copy this one file (`.pak`) to your chosen subfolder
+3. Path examples:
    - `D:\Steam\steamapps\common\WuchangFallenFeathers\SB\Content\Paks\~mods\`
    - `D:\Epic Games\WuchangFallenFeathers\SB\Content\Paks\~mods\`
    - `D:\Steam\steamapps\common\WuchangFallenFeathers\SB\Content\Paks\LogicMods\`
@@ -381,18 +381,18 @@ You have **two installation folder options**:
 ## Step 3: Verification and Testing
 
 ### Pre-Launch Checklist
-- ✅ **Wuchang Mod Enabler** installed and functional
-- ✅ **Correct file naming** for your platform
-- ✅ **Files placed in proper directory** 
-- ✅ **One .pak file** copied correctly
-- ✅ **No file conflicts** with other mods
+- ✅ Wuchang Mod Enabler installed and functional
+- ✅ Correct file naming for your platform
+- ✅ Files placed in proper directory 
+- ✅ One .pak file copied correctly
+- ✅ No file conflicts with other mods
 
 ### Testing Your Installation
-1. **Launch the game** normally
-2. **Check for mod functionality** in-game
-3. **Monitor for crashes** or conflicts
-4. **Verify assets load correctly**
-5. **Confirm mod enabler is detecting your mods**
+1. Launch the game normally
+2. Check for mod functionality in-game
+3. Monitor for crashes or conflicts
+4. Verify assets load correctly
+5. Confirm mod enabler is detecting your mods
 
 ---
 
@@ -413,20 +413,20 @@ You have **two installation folder options**:
 - Check game version compatibility
 
 #### Mod Enabler Issues
-- **Download the latest version** of Wuchang Mod Enabler
-- **Check compatibility** with your game version
-- **Verify installation** according to enabler documentation
-- **Test with a known working mod** to confirm functionality
+- Download the latest version of Wuchang Mod Enabler
+- Check compatibility with your game version
+- Verify installation according to enabler documentation
+- Test with a known working mod to confirm functionality
 
 #### Asset Conflicts
 > [!CAUTION]
 > **Avoiding Mod Conflicts**
 > 
-> - **Never install multiple mods** that replace the same game asset
-> - **Test mods individually** before combining them
-> - **Keep backup saves** before installing new mods
-> - **Document your installed mods** for easier troubleshooting
-> - **Ensure mod enabler supports multiple mods** simultaneously
+> - Never install multiple mods that replace the same game asset
+> - Test mods individually before combining them
+> - Keep backup saves before installing new mods
+> - Document your installed mods for easier troubleshooting
+> - Ensure mod enabler supports multiple mods simultaneously
 
 ### Platform-Specific Issues
 
@@ -447,18 +447,18 @@ You have **two installation folder options**:
 ## Best Practices
 
 ### Organization Tips
-- **Keep [Wuchang Mod Enabler](https://ayakamods.cc/mods/wuchang-mod-enabler.819/) updated** to the latest version
-- **Use descriptive mod names** for easier identification
-- **Keep mod documentation** with installation notes
-- **Create mod lists** for different playthroughs
-- **Regular backups** of working mod configurations
+- Keep [Wuchang Mod Enabler](https://ayakamods.cc/mods/wuchang-mod-enabler.819/) updated to the latest version
+- Use descriptive mod names for easier identification
+- Keep mod documentation with installation notes
+- Create mod lists for different playthroughs
+- Regular backups of working mod configurations
 
 ### Safety Guidelines
-- **Always backup save files** before installing mods or enabler
-- **Test mods in isolation** before combining them
-- **Keep original game files** intact
-- **Monitor game performance** after mod installation
-- **Update enabler** when game receives major updates
+- Always backup save files before installing mods or enabler
+- Test mods in isolation before combining them
+- Keep original game files intact
+- Monitor game performance after mod installation
+- Update enabler when game receives major updates
 
 ---
 
@@ -467,16 +467,16 @@ You have **two installation folder options**:
 ### Quick Reference
 
 **Xbox Game Pass PC Users:**
-- **Prerequisite**: Wuchang Mod Enabler installed
-- **Filename**: `Project_Plague-WinGDK_4_P.pak`
-- **Location**: Main Paks folder
-- **No subfolders** required
+- Prerequisite: Wuchang Mod Enabler installed
+- Filename: `Project_Plague-WinGDK_4_P.pak`
+- Location: Main Paks folder
+- No subfolders required
 
 **Steam/Epic Users:**
-- **Prerequisite**: Wuchang Mod Enabler installed
-- **Filename**: `[AnyName]_P.pak`
-- **Location**: `~mods` or `LogicMods` subfolder
-- **Flexible naming** and organization
+- Prerequisite: Wuchang Mod Enabler installed
+- Filename: `[AnyName]_P.pak`
+- Location: `~mods` or `LogicMods` subfolder
+- Flexible naming and organization
 
 > [!NOTE]
 > **Staying Updated**
