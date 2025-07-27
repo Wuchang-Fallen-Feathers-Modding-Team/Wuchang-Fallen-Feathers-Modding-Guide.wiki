@@ -1,86 +1,153 @@
+# Wuchang: Fallen Feathers - Mod Packaging Guide
+
+## Overview
+
+This guide will walk you through the process of packaging your Wuchang: Fallen Feathers mods into distributable `.pak` files. You'll learn how to use PrimaryAssetLabels, assign chunk IDs, and create proper mod packages.
+
 > [!IMPORTANT]
-> There are two methods to package mods: cooking for Windows and then using retoc to create the mod archives, or package directly as archives from the engine.
-For Wuchang: Fallen Feathers, we currently only use the Packaging process until Retoc works with the game.
+> There are two methods available for packaging mods: cooking for Windows and then using Retoc to create mod archives, or packaging directly as archives from the engine. For Wuchang: Fallen Feathers, we currently use **only the direct packaging process** until Retoc compatibility is established with the game.
 
-## Step 1: PrimaryAssetLabel
+---
 
-To turn your assets inside UE into a mod (.utoc.ucas.pak), first you need to create a `DataAsset` and choose `PrimaryAssetLabel` from the list.
-You can create it in the folder where your model is for easier review, but technically, it can be anywhere you want.
+## Step 1: Creating a PrimaryAssetLabel
 
-> Click Add/Import> Miscellaneous> Date Asset >PrimaryAssetLabel
+To convert your assets within Unreal Engine into a mod package (`.utoc`, `.ucas`, `.pak`), you must first create a `DataAsset` and select `PrimaryAssetLabel` from the available options.
 
-<img alt="UE5AddPAL" src="https://github.com/user-attachments/assets/65bf64e9-38c0-42df-a7a2-6a3bb711f9cf" />
+### Creating the PrimaryAssetLabel
 
-After choosing PrimaryAssetLabel example like this:
+1. **Navigate to your asset location** (you can create it in the same folder as your model for easier organization, though it can be placed anywhere)
 
-<img alt="UE5ChoosePALCreation" src="https://github.com/user-attachments/assets/11a6c168-4bc8-4590-9e65-f6500791adc4" />
+2. **Create the DataAsset**:
+   - **Right-click** in the Content Browser
+   - Select **Add/Import** → **Miscellaneous** → **Data Asset** → **PrimaryAssetLabel**
 
-Set `priority` to `1` ( default value `0` has been proven to be working, but just in case)
+![Creating PrimaryAssetLabel](https://github.com/user-attachments/assets/65bf64e9-38c0-42df-a7a2-6a3bb711f9cf)
 
-Then you put in a ChunkID which can be anything except the ID the Game already uses, for example, chunk ID: `96`
+3. **Name your PrimaryAssetLabel** appropriately (example: "MyModLabel")
 
-Set `Cook Rule` to `Always Cook` and add your Assets in the List under `Explicit Assets`.
+![PrimaryAssetLabel Creation](https://github.com/user-attachments/assets/11a6c168-4bc8-4590-9e65-f6500791adc4)
 
-Enable/Toggle on `Is Runtime Label` option on PrimaryAssetLabel (PAL) like this:
+### Configuring PrimaryAssetLabel Settings
 
-<img alt="UE5PALOptions" src="https://github.com/user-attachments/assets/7886dc3c-8ee5-4850-b479-d22ef1f4335a" />
+Open your newly created PrimaryAssetLabel and configure the following settings:
 
-Click the `+` button under the Explicit Assets section to add each imported asset you need.
+#### Basic Configuration
+- **Priority**: Set to `1` (while `0` has been proven to work, `1` provides additional safety)
+- **Chunk ID**: Choose any number **except** IDs already used by the game (example: `96`)
+- **Cook Rule**: Set to **Always Cook**
+- **Is Runtime Label**: ✅ **Enable this option**
 
-Click `Save` in the PrimaryAssetLabel window.
+#### Adding Assets
+1. **Locate the Explicit Assets section**
+2. **Click the `+` button** to add each imported asset you need for your mod
+3. **Add only the assets you want to include** in your mod package
 
-Click `Save All` in UE.
+![PrimaryAssetLabel Configuration](https://github.com/user-attachments/assets/7886dc3c-8ee5-4850-b479-d22ef1f4335a)
 
-> [!WARNING]
-> You should not have Skeleton included in PrimaryAssetLabel. You should only have assets you wanna replace to be assigned in a label, for example, textures, models(Skeletal mesh). If you didn't work on any materials in UE, then don't assign it either. If you didn't need a custom PhysicsAsset, then you can delete the PhysicsAsset in UE or leave it as not assigned with its original name from import. If you are not using Koenji's InvertFix AnimBP, then don't assign an Animation Blueprint.
+#### Save Your Configuration
+1. **Click Save** in the PrimaryAssetLabel window
+2. **Click Save All** in Unreal Engine
 
-> Skeletal Mesh(purple): Assign
-
-> Skeleton(blue): Don't assign
-
-> Textures(red): Assign
-
-> AnimBP(orange): Don't assign if it's a dummy AnimBP. 
-
-> PhysicsAsset(yellow): Assign if customized.
-
-> Material(green): Assign only if modified.
-
-## Step 2(Optional): Assign to Chunk
-
-Alternatively, you can still do manual chunk ID assigning even after finishing PrimaryAssetLabel to ensure you won't encounter random errors. You can skip this step if no error is encountered when launching the game.
-
-Right click on your modified asset> `Assign Action`> `Assign to Chunk`> set a number that's the same as in your PrimaryAssetLabel> `Save all`
-
-
+### Asset Assignment Guidelines
 
 > [!WARNING]
-> Don't assign a Chunk ID with Skeleton, but your model(Skeleton Mesh) and textures. It's not necessary to assign PhysicsAsset if you didn't swap any models or have it customized. If you haven't modified material assets, then don't assign it either. If you are not using Koenji's InvertFix AnimBP, then don't assign an Animation Blueprint.
+> **Critical Asset Assignment Rules**
+> 
+> Follow these guidelines to ensure proper mod functionality and avoid conflicts:
 
-> Skeletal Mesh(purple): Assign
+**✅ Assets to INCLUDE in PrimaryAssetLabel:**
+- **Skeletal Mesh** (purple icon) - Always assign
+- **Textures** (red icon) - Always assign  
+- **Physics Asset** (yellow icon) - Only if customized
+- **Materials** (green icon) - Only if modified
 
-> Skeleton(blue): Don't assign
+**❌ Assets to EXCLUDE from PrimaryAssetLabel:**
+- **Skeleton** (blue icon) - Never assign
+- **Animation Blueprint** (orange icon) - Don't assign if it's a dummy AnimBP
+- **Unmodified assets** - Don't assign default/unchanged assets
 
-> Textures(red): Assign
+---
 
-> AnimBP(orange): Don't assign if it's a dummy AnimBP. 
+## Step 2: Manual Chunk Assignment (Optional)
 
-> PhysicsAsset(yellow): Assign if customized.
+This step provides additional safety by manually assigning chunk IDs to ensure no random errors occur during gameplay. You can skip this step if no errors are encountered when testing your mod.
 
-> Material(green): Assign only if modified.
+### Manual Assignment Process
 
-Click `Save All`  in your uproject after all sets up to apply the changes before packaging.
+1. **Right-click on your modified asset** in the Content Browser
+2. **Select Assign Action** → **Assign to Chunk**
+3. **Enter the same Chunk ID** number used in your PrimaryAssetLabel
+4. **Click Save All**
 
-## Step 3: Packaging Project
+### Asset Assignment Guidelines (Manual Method)
 
-Go to `File`> `Packaging Project`> `Windows`, choose an output folder, and it will create pakchunk files for each ChunkID that exists in your project. You can set multiple up by creating multiple DataAssets.
+> [!WARNING]
+> **Manual Chunk Assignment Rules**
+> 
+> Apply the same asset selection criteria as with PrimaryAssetLabel:
 
+**✅ Assets to assign to chunks:**
+- **Skeletal Mesh** (purple icon)
+- **Textures** (red icon)
+- **Physics Asset** (yellow icon) - Only if customized
+- **Materials** (green icon) - Only if modified
 
+**❌ Assets to avoid:**
+- **Skeleton** (blue icon) - Never assign
+- **Animation Blueprint** (orange icon) - Don't assign if it's a dummy AnimBP
+- **Unmodified default assets**
+
+**Final Step**: Click **Save All** in your project to apply all changes before packaging.
+
+---
+
+## Step 3: Packaging Your Project
+
+### Packaging Process
+
+1. **Navigate to File Menu**:
+   - Go to **File** → **Package Project** → **Windows**
+
+2. **Choose Output Location**:
+   - Select a destination folder for your packaged mod files
+
+3. **Wait for Packaging**:
+   - The engine will create `pakchunk` files for each Chunk ID present in your project
+   - You can create multiple mod packages by setting up multiple DataAssets with different Chunk IDs
+
+### Automation Tools
 
 > [!TIP]
-> To automate this process of packaging and [installing](https://github.com/Wuchang-Fallen-Feathers-Modding-Team/Wuchang-Fallen-Feathers-Modding-Guide/wiki/Installing-Mods), you can use [PRMZL](https://github.com/Misberave/UE-Mod-PRMZL/tree/Stellar-Blade), a batch script that, after setting up with all the paths, will Pack>Rename>Move>optionally zip and launch the game. Upon your experimenting and editing, you can save the changed results in the Engine, run the batch, and wait for the Game to boot up.
+> **Streamline Your Workflow**
+> 
+> To automate the packaging and installation process, consider using [PRMZL](https://github.com/Misberave/UE-Mod-PRMZL/tree/Stellar-Blade), a batch script that handles the complete workflow: **Pack** → **Rename** → **Move** → **Zip** (optional) → **Launch Game**.
+> 
+> After initial setup with all necessary paths, you can simply save your changes in the engine, run the batch script, and wait for the game to boot up with your mod installed.
 
-Alternatively, we might add more details of the Installation if later, when the Custom Engine is updated for Stellar Blade. Stay Tuned. For now, you can use the [Epic Launcher version](https://store.epicgames.com/en-US/download) for the entire mod packaging process.
+### Engine Version Notes
+
+We may provide additional installation details when the Custom Engine receives updates for Stellar Blade compatibility. For now, you can use the standard Epic Games Launcher version for the entire mod packaging process.
+
+---
+
+## Next Steps
 
 > [!NOTE]
-> Next we will move on to the step of [Installing Mods](https://github.com/Wuchang-Fallen-Feathers-Modding-Team/Wuchang-Fallen-Feathers-Modding-Guide/wiki/Installing-Mods)
+> **Continue Your Modding Journey**
+> 
+> Now that you've successfully packaged your mod, proceed to the next step: [Installing Mods](https://github.com/Wuchang-Fallen-Feathers-Modding-Team/Wuchang-Fallen-Feathers-Modding-Guide/wiki/Installing-Mods)
+
+---
+
+## Troubleshooting
+
+### Common Issues
+- **Package fails to build**: Verify all required assets are properly assigned
+- **Game crashes on load**: Check that you haven't included Skeleton assets in your package
+- **Textures not loading**: Ensure texture assets are included in the PrimaryAssetLabel
+
+### Best Practices
+- Always test your mod with a clean game installation
+- Keep backup copies of your project before packaging
+- Use descriptive names for your PrimaryAssetLabels and chunk IDs
+- Document which assets you've modified for future reference
