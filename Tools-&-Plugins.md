@@ -11,8 +11,6 @@
 
 • [UassetGUI](https://github.com/atenfyr/UAssetGUI)
 
-• [Umodel](https://drive.google.com/file/d/1VNeIShDeOyUuHZ13RQqZs7wzeuerL0j4/view?usp=drive_link)
-
 ## Model Import and Sculpting:
 
 • [Blender 4.0+](https://www.blender.org/download/)
