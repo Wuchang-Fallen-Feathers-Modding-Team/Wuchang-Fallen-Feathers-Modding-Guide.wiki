@@ -35,7 +35,7 @@ Open your newly created PrimaryAssetLabel and configure the following settings:
 - **Priority**: Set to `1` (while `0` has been proven to work, `1` provides additional safety)
 - **Chunk ID**: Choose any number **except** IDs already used by the game (example: `96`)
 - **Cook Rule**: Set to **Always Cook**
-- **Is Runtime Label**: ✅ **Enable this option**
+- **Is Runtime Label**: Enable/Toggle on this option
 
 #### Adding Assets
 1. **Locate the Explicit Assets section**
