@@ -63,7 +63,7 @@ Create a new project inside the launcher using the following configuration:
 
 ## **OR**
 
-Open **Edit** → **Project Settings** → **Project** → **Packaging** → Change/Set from **Development** to **Shipping**
+**Navigation Path**: Open **Edit** → **Project Settings** → **Project** → **Packaging** → Change/Set from **Development** to **Shipping**
 
 
 ## Step 4: Essential Project Settings Configuration
@@ -103,7 +103,7 @@ Enable the **Allow Chunk ID Assignment** feature in editor preferences. This all
 
 ## **OR**
 
-Open **Edit** → **Editor Preferences** → **General** → **Experimental** → Enable/Toggle on **Allow Chunk ID Assignment**
+**Navigation Path**: Open **Edit** → **Editor Preferences** → **General** → **Experimental** → Enable/Toggle on **Allow Chunk ID Assignment**
 
 <img alt="UE5EditorPreferencesEnableAllowChunkID" src="https://github.com/user-attachments/assets/7d53b381-cfb3-4b08-a19c-53abd3dccd76" />
 
