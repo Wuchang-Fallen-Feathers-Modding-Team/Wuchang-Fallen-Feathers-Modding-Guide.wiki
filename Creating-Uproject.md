@@ -46,8 +46,8 @@ Create a new project inside the launcher using the following configuration:
 2. **Select Template**: Choose **Blank**
 3. **Choose Project Location**: Select a location on your disk where the project will be stored
 4. **Disable the following options**:
-   - ❌ **Starter Content** (we'll remove this manually later)
-   - ❌ **Raytracing** (not needed for modding)
+   - ❌ **Starter Content** (Not useful for modding)
+   - ❌ **Raytracing** (Optional but not needed for modding)
 5. **Name your project**: Choose any name you prefer (example: "Project_Plague")
 
 ![Unreal Engine Project Settings](https://github.com/user-attachments/assets/da8b3b72-c3ad-4780-90b4-0245fd8912c2)
