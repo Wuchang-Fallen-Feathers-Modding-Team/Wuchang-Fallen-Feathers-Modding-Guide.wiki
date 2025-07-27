@@ -31,7 +31,7 @@
 
 • [JsonAsAsset](https://github.com/JsonAsAsset/JsonAsAsset) 
 
-• [UE4SS](https://github.com/Chrisr0/RE-UE4SS) - (works for Wuchang: Fallen Feathers)
+• [UE4SS](https://github.com/Chrisr0/RE-UE4SS) (works for Wuchang: Fallen Feathers)
 
 ## Texture Editing and Converting:
 
