@@ -56,7 +56,17 @@ Create a new project inside the launcher using the following configuration:
 
 ---
 
-## Step 3: Essential Project Settings Configuration
+
+## Step 3: Change Project Settings at Build Configuration
+
+**Navigation Path**: Open **Edit** → **Project Settings** → Search "build" → Change/Set from **Development** to **Shipping**
+
+## **OR**
+
+Open **Edit** → **Project Settings** → **Project** → **Packaging** → Change/Set from **Development** to **Shipping**
+
+
+## Step 4: Essential Project Settings Configuration
 
 Once the project window loads, you need to configure several critical settings for mod development.
 
@@ -89,7 +99,11 @@ In the **Packaging** section, enable the following options:
 
 Enable the **Allow Chunk ID Assignment** feature in editor preferences. This allows you to manually assign Chunk IDs to your assets in Unreal Engine.
 
-**Navigation Path**: Open **Edit** → **Editor Preferences** → Search "chunk" → **General** → **Experimental** → Enable/Toggle on **Allow Chunk ID Assignment**
+**Navigation Path**: Open **Edit** → **Editor Preferences** → Search "chunkID" → Enable/Toggle on **Allow Chunk ID Assignment**
+
+## **OR**
+
+Open **Edit** → **Editor Preferences** → **General** → **Experimental** → Enable/Toggle on **Allow Chunk ID Assignment**
 
 <img alt="UE5EditorPreferencesEnableAllowChunkID" src="https://github.com/user-attachments/assets/7d53b381-cfb3-4b08-a19c-53abd3dccd76" />
 
