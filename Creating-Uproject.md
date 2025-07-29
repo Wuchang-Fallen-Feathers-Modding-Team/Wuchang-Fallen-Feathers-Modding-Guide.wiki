@@ -79,18 +79,22 @@ Navigate to **Edit** → **Project Settings**
 ### Configure Packaging Settings
 
 > [!NOTE]
-> You need to enable the **Generate Chunks** feature for proper [[Mod Packaging](https://github.com/Wuchang-Fallen-Feathers-Modding-Team/Wuchang-Fallen-Feathers-Modding-Guide/wiki/Packaging-Mods)] functionality.
+> You need to enable the **Generate Chunks** and disable the **IOStore** feature for proper [[Mod Packaging](https://github.com/Wuchang-Fallen-Feathers-Modding-Team/Wuchang-Fallen-Feathers-Modding-Guide/wiki/Packaging-Mods)] functionality.
 
 In the **Packaging** section, enable the following options:
 
 1. Enable/Toggle on **Generate Chunks**
-2. Enable/Toggle on **Cook everything in the project content directory (ignore list of maps below)**
+2. Disable/Toggle off **IOStore**
+3. Enable/Toggle on **Cook everything in the project content directory (ignore list of maps below)**
 
 > [!TIP]
 > To zoom in on any image, right-click and select "Open image in new tab" for better visibility.
 
 ## Generate Chunks:
 <img alt="UE5ProjectEnableChunk" src="https://github.com/user-attachments/assets/955d0500-290d-4958-aac3-69692f1a4a16" />
+
+## IOStore:
+<img alt="UE5DisableIOStore" src="https://github.com/user-attachments/assets/2498512d-a0b2-4aa8-b31d-752ae1091c75" />
 
 ## Cook everything in the project content directory (ignore list of maps below):
 <img alt="UE5ProjectEnableChunkEverythingProjectContent" src="https://github.com/user-attachments/assets/89ee3ff6-3cf1-4551-ae7f-3261210738a9" />
