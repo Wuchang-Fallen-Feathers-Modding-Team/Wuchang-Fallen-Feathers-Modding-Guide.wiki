@@ -130,5 +130,3 @@ This workflow mirrors the same process that professional game developers use to 
 - [[Official Unreal Engine Documentation](https://docs.unrealengine.com/)]
 - [[Visual Studio Setup for UE](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-visual-studio-for-unreal-engine)]
 - [[Wuchang Modding Community](https://github.com/Wuchang-Fallen-Feathers-Modding-Team)]
-
-*Happy modding!* 🎮
