@@ -130,4 +130,6 @@ These skin IDs can be used for:
 
 ---
 
+Thanks to @briefcase_sharpie for adding the Skin IDs!
+
 *Total Skins Documented: 50+ unique outfits*
