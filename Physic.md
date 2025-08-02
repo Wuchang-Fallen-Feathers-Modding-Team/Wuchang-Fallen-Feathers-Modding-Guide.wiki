@@ -15,7 +15,7 @@
 ![12](https://github.com/user-attachments/assets/11e8d21c-24df-41de-9a30-14127881eab2)
 ![13](https://github.com/user-attachments/assets/991cbb0b-b85f-4ff7-bac1-54faa251b029)
 
-## **Leaving pink area so the feathers can hold into something and don't fall**
+## **Leaving pink area so the feathers can hold into something and don't fall
 ![14](https://github.com/user-attachments/assets/bf4311e8-cc68-4b43-914c-8e13fe66c315)
 ![15](https://github.com/user-attachments/assets/8b705518-24b7-44a2-85c8-22d5cd9e1d2e)
 ![16](https://github.com/user-attachments/assets/669ca603-3321-44ac-8577-118766db247b)
