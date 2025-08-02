@@ -1,5 +1,5 @@
 - [Home](Home)
-  - [Tools](https://github.com/Wuchang-Fallen-Feathers-Modding-Team/Wuchang-Fallen-Feathers-Modding-Guide/wiki/Tools-&-Plugins#tool-and-plugin-list)
+  - [Tools & Plugins](https://github.com/Wuchang-Fallen-Feathers-Modding-Team/Wuchang-Fallen-Feathers-Modding-Guide/wiki/Tools-&-Plugins#tool-and-plugin-list)
   - [Extracting Game Files](Extracting-game-files)
   - [Creating UE Project](https://github.com/Wuchang-Fallen-Feathers-Modding-Team/Wuchang-Fallen-Feathers-Modding-Guide/wiki/Creating-Uproject)
   - [Packaging Mods](Packaging-Mods)
