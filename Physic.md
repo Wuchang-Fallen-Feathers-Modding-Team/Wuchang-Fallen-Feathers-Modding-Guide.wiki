@@ -17,3 +17,5 @@
 ![14](https://github.com/user-attachments/assets/bf4311e8-cc68-4b43-914c-8e13fe66c315)
 ![15](https://github.com/user-attachments/assets/8b705518-24b7-44a2-85c8-22d5cd9e1d2e)
 ![16](https://github.com/user-attachments/assets/669ca603-3321-44ac-8577-118766db247b)
+
+[Plane material setup](https://github.com/Wuchang-Fallen-Feathers-Modding-Team/Wuchang-Fallen-Feathers-Modding-Guide/wiki/Materials)
