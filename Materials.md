@@ -1,4 +1,4 @@
-## Invisible material
+## Invisible material setup
 ![17](https://github.com/user-attachments/assets/9d4864cc-967a-460c-ab2c-e92fcd608fd3)
 ![18](https://github.com/user-attachments/assets/7a602bb1-6e25-4dbe-ba06-ed530cb04849)
 ![19](https://github.com/user-attachments/assets/6f91a46d-625b-4324-9d68-36da68929ad9)
