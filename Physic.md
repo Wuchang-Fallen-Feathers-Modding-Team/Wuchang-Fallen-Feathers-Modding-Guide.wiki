@@ -1,4 +1,4 @@
-## Painting physics on cloth and feathers.
+## Painting physics on feathers.
 ### Work Flow
 
 ![1](https://github.com/user-attachments/assets/bfe6c651-06ec-487e-8561-0373a6fe6a6f)
