@@ -6,6 +6,7 @@
 ![21](https://github.com/user-attachments/assets/33bc98fd-e46e-4207-bed7-12c4e66f1fe2)
 ![22](https://github.com/user-attachments/assets/faf807f8-8e85-44f6-93ce-7654258d806d)
 ![23](https://github.com/user-attachments/assets/8b4b8d80-b8f6-44b3-b078-7d397482ca64)
+You need need instance for the invisible material, follow the remaining steps.
 ![24](https://github.com/user-attachments/assets/c46b9173-9ade-499d-9215-02375f62c7a7)
 ![25](https://github.com/user-attachments/assets/c30c4eab-9671-4580-9e5a-5d12eb26a026)
 ![26](https://github.com/user-attachments/assets/618b03b9-8f73-4f1b-8f05-4bff2ffdacef)
