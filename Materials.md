@@ -9,7 +9,7 @@
 ### You need need instance for the invisible material, follow the remaining steps.
 
 ![23](https://github.com/user-attachments/assets/8b4b8d80-b8f6-44b3-b078-7d397482ca64)
-![24](https://github.com/user-attachments/assets/859cdae7-acd6-4cd2-9fc0-413c22dc6a69)
+
 ![25](https://github.com/user-attachments/assets/8a94b132-da8d-43d2-af05-26f3c7efa16c)
 ![27](https://github.com/user-attachments/assets/3eb5574d-d61d-4573-928b-21a1326e0eeb)
 ![26](https://github.com/user-attachments/assets/618b03b9-8f73-4f1b-8f05-4bff2ffdacef)
